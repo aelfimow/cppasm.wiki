@@ -1,4 +1,4 @@
-Welcome to the cppasm wiki!
+Welcome to the `cppasm` wiki!
 
 `cppasm` is a C++ generator for x86 assembly code.
 
