@@ -48,9 +48,11 @@ instructions and to assemble it using GNU assembler.
 The test is successful, if the assembler does not complain.
 Additionally, the generated assembler code has been reviewed and added to the git repository,
 so `git status` output must be checked for any changes.
-The tests are divided into [32-bit](https://github.com/aelfimow/cppasm/tests/test32) and [64-bit](https://github.com/aelfimow/cppasm/tests/test64) tests.
-The test code is also compiled with [Visual Studio 2019](https://github.com/aelfimow/cppasm/VisualStudio2019), but
-the source code is just compiled only and the assembly source code output is ignored.
+The tests are divided into [32-bit](https://github.com/aelfimow/cppasm/tree/master/tests/test32)
+and [64-bit](https://github.com/aelfimow/cppasm/tree/master/tests/test64) tests.
+The test code is also compiled with
+[Visual Studio 2019](https://github.com/aelfimow/cppasm/tree/master/VisualStudio2019), but
+the source code is there just compiled only and the assembly source code output is ignored.
 
 Improved [tests](https://github.com/aelfimow/cppasm-test)
 can be found using [googletest](https://github.com/google/googletest) framework.
