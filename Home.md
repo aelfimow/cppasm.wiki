@@ -36,20 +36,20 @@ to see how to use the generator. The examples follow the same pattern. There is 
 generator for some assembly function in the output subdirectory, and an `example.cpp`, a simple
 application using generated assembly function.
 Following examples are available:
-* [clflush](https://github.com/aelfimow/cppasm/tree/master/clflush)
-* [collatz](https://github.com/aelfimow/cppasm/tree/master/collatz)
-* [cpuid](https://github.com/aelfimow/cppasm/tree/master/cpuid)
-* [div-arithm](https://github.com/aelfimow/cppasm/tree/master/div-arithm)
-* [fpuconst](https://github.com/aelfimow/cppasm/tree/master/fpuconst)
-* [isbn-10](https://github.com/aelfimow/cppasm/tree/master/isbn-10)
-* [isbn-13](https://github.com/aelfimow/cppasm/tree/master/isbn-13)
-* [lea-arithm](https://github.com/aelfimow/cppasm/tree/master/lea-arithm)
-* [macheps](https://github.com/aelfimow/cppasm/tree/master/macheps)
-* [rc4](https://github.com/aelfimow/cppasm/tree/master/rc4)
-* [rdtsc](https://github.com/aelfimow/cppasm/tree/master/rdtsc)
-* [thousand-nops](https://github.com/aelfimow/cppasm/tree/master/thousand-nops)
-* [xorshift-rng](https://github.com/aelfimow/cppasm/tree/master/xorshift-rng)
-* [xorshift-rng-2](https://github.com/aelfimow/cppasm/tree/master/xorshift-rng-2)
+* [clflush](https://github.com/aelfimow/cppasm/tree/master/examples/clflush)
+* [collatz](https://github.com/aelfimow/cppasm/tree/master/examples/collatz)
+* [cpuid](https://github.com/aelfimow/cppasm/tree/master/examples/cpuid)
+* [div-arithm](https://github.com/aelfimow/cppasm/tree/master/examples/div-arithm)
+* [fpuconst](https://github.com/aelfimow/cppasm/tree/master/examples/fpuconst)
+* [isbn-10](https://github.com/aelfimow/cppasm/tree/master/examples/isbn-10)
+* [isbn-13](https://github.com/aelfimow/cppasm/tree/master/examples/isbn-13)
+* [lea-arithm](https://github.com/aelfimow/cppasm/tree/master/examples/lea-arithm)
+* [macheps](https://github.com/aelfimow/cppasm/tree/master/examples/macheps)
+* [rc4](https://github.com/aelfimow/cppasm/tree/master/examples/rc4)
+* [rdtsc](https://github.com/aelfimow/cppasm/tree/master/examples/rdtsc)
+* [thousand-nops](https://github.com/aelfimow/cppasm/tree/master/examples/thousand-nops)
+* [xorshift-rng](https://github.com/aelfimow/cppasm/tree/master/examples/xorshift-rng)
+* [xorshift-rng-2](https://github.com/aelfimow/cppasm/tree/master/examples/xorshift-rng-2)
 
 ## Source code
 The generator source code files can be found under [src](https://github.com/aelfimow/cppasm/tree/master/src).
