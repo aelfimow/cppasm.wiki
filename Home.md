@@ -7,7 +7,7 @@ Generated assembly source code syntax is: `AT&T`.
 ## The Idea
 
 The idea behind this generator is to encapsulate every instruction and CPU register
-in its own class. Every class name can be found in the Intel developer's manuals, e.g.
+in its own `C++` class. Every class name can be found in the Intel developer's manuals, e.g.
 `imm8` class represents an 8-bit immediate value, `m16` class represents a memory address of
 a 16-bit data word.
 
@@ -36,7 +36,7 @@ generator for some assembly function in the output subdirectory, and an `example
 application using generated assembly function.
 
 ## Source code
-The generator source code files can be found under [src](src).
+The generator source code files can be found under [src](https://github.com/aelfimow/cppasm/tree/master/src).
 
 ## Compiler
 I am using [mingw-w64](https://mingw-w64.org) to compile the C++ source files and
@@ -52,7 +52,8 @@ The tests are divided into [32-bit](https://github.com/aelfimow/cppasm/tree/mast
 and [64-bit](https://github.com/aelfimow/cppasm/tree/master/tests/test64) tests.
 The test code is also compiled with
 [Visual Studio 2019](https://github.com/aelfimow/cppasm/tree/master/VisualStudio2019), but
-the source code is there just compiled only and the assembly source code output is ignored.
+the source code is just compiled only and the assembly source code output is ignored, because
+the `AT&T` syntax is not compatible with Visual Studio tools.
 
 Improved [tests](https://github.com/aelfimow/cppasm-test)
 can be found using [googletest](https://github.com/google/googletest) framework.
