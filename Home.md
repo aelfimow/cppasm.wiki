@@ -67,7 +67,7 @@ so `git status` output must be checked for any changes.
 The tests are divided into [32-bit](https://github.com/aelfimow/cppasm/tree/master/tests/test32)
 and [64-bit](https://github.com/aelfimow/cppasm/tree/master/tests/test64) tests.
 The test code is also compiled with
-[Visual Studio 2019](https://github.com/aelfimow/cppasm/tree/master/VisualStudio2019), but
+[Visual Studio 2022](https://github.com/aelfimow/cppasm/tree/master/VisualStudio2022), but
 the source code is just compiled only and the assembly source code output is ignored, because
 the `AT&T` syntax is not compatible with Visual Studio tools.
 
@@ -81,7 +81,3 @@ have their reasons for it.
 
 I hope, anyone, a hobby programmer or someone, who is just tired thinking about
 portability of his code all the time, will find this generator helpful.
-
-## Acknowledgements
-Thanks to [Marcel Blanck](https://github.com/MarcelBlanck) for taking a look at this repository
-from time to time and giving some hints.
